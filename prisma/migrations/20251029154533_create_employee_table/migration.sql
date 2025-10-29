@@ -1,0 +1,10 @@
+-- CreateTable
+CREATE TABLE `employee` (
+    `id` INTEGER NOT NULL AUTO_INCREMENT,
+    `firstName` VARCHAR(191) NOT NULL,
+    `LastName` VARCHAR(191) NOT NULL,
+    `Salary` INTEGER NOT NULL,
+    `birthDay` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+
+    PRIMARY KEY (`id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
